@@ -52,7 +52,7 @@ The reviewer account is a shared email-and-password account created for people e
 
 Both files are also on the [v1.0.0 release page](https://github.com/vishavmehra/Omnicult/releases/tag/v1.0.0).
 
-It is one live session on the deployed app with the reviewer account. It starts at sign-in, creates a new campaign, and uses all 56 features, with every AI step running live on Vertex AI. The voice-over explains each feature, the Google service behind it, and how every number on screen is produced. Waiting time is sped up, and the corner shows the real elapsed time and playback speed.
+The walkthrough is one live session on the deployed app with the reviewer account. It starts at sign-in, creates a new campaign, and uses all 56 features, with every AI step running live on Vertex AI. The voice-over explains each feature, the Google service behind it, and how every number on screen is produced. Waiting time is sped up, and the corner shows the real elapsed time and playback speed.
 
 | Time | Chapter |
 |---|---|
