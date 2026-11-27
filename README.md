@@ -33,6 +33,15 @@ Omnicult takes a campaign made for one Indian state and helps a team bring it to
 
 ---
 
+## Watch
+
+| Video | Link |
+|---|---|
+| **3-minute film**: why we built Omnicult and what it does | [youtu.be/StbMIErgkJI](https://youtu.be/StbMIErgkJI) |
+| **Full walkthrough** (50 min): every workspace end to end | [youtu.be/lLYN2NyLCQA](https://youtu.be/lLYN2NyLCQA) |
+
+Want the files? Both videos are in the [v1.0.0 release](https://github.com/vishavmehra/Omnicult/releases/tag/v1.0.0), ready to download.
+
 ## Live deployment
 
 | | |
