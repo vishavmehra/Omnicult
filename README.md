@@ -33,15 +33,6 @@ Omnicult takes a campaign made for one Indian state and helps a team bring it to
 
 ---
 
-## Watch
-
-| Video | Link |
-|---|---|
-| **3-minute film**: why we built Omnicult and what it does | [youtu.be/StbMIErgkJI](https://youtu.be/StbMIErgkJI) |
-| **Full walkthrough** (50 min): every workspace end to end | [youtu.be/lLYN2NyLCQA](https://youtu.be/lLYN2NyLCQA) |
-
-Want the files? Both videos are in the [v1.0.0 release](https://github.com/vishavmehra/Omnicult/releases/tag/v1.0.0), ready to download.
-
 ## Live deployment
 
 | | |
@@ -49,16 +40,17 @@ Want the files? Both videos are in the [v1.0.0 release](https://github.com/visha
 | Web app | https://omnicult-app.web.app (Firebase Hosting in front of Cloud Run) |
 | API | https://omnicult-api-671429087856.asia-south1.run.app ([`/health`](https://omnicult-api-671429087856.asia-south1.run.app/health)) |
 | Reviewer account | email `omnicult-judge@example.com`, password `Omnicult-Judge-2026` |
-| 3-minute film | [Watch the film (3 min, 1080p)](https://github.com/vishavmehra/Omnicult/releases/download/v1.0.0/omnicult-film.mp4) |
-| Walkthrough video | [Watch or download (50 min, 1080p, captions)](https://github.com/vishavmehra/Omnicult/releases/download/v1.0.0/omnicult-walkthrough.mp4) · [release page](https://github.com/vishavmehra/Omnicult/releases/tag/v1.0.0) |
 
 The reviewer account is a shared email-and-password account created for people evaluating the app. Google sign-in and **Try the demo** also work from the sign-in page. Try the demo uses Firebase anonymous sign-in and opens a fully seeded fictional brand, Aamod Diwali 2027, with no account needed. The credentials above are public on purpose, so do not enter real personal or brand data into the shared account.
 
-## Walkthrough video
+## Watch
 
-[**Watch the 3-minute film**](https://github.com/vishavmehra/Omnicult/releases/download/v1.0.0/omnicult-film.mp4): why we built Omnicult, what it does and what makes it different.
+| Video | Watch online | Download |
+|---|---|---|
+| **3-minute film**: why we built Omnicult, what it does and what makes it different | [YouTube](https://youtu.be/StbMIErgkJI) | [omnicult-film.mp4](https://github.com/vishavmehra/Omnicult/releases/download/v1.0.0/omnicult-film.mp4) |
+| **Full walkthrough** (50 min 29 s, captions): every feature on the live app | [YouTube](https://youtu.be/lLYN2NyLCQA) | [omnicult-walkthrough.mp4](https://github.com/vishavmehra/Omnicult/releases/download/v1.0.0/omnicult-walkthrough.mp4) |
 
-[**Watch the walkthrough**](https://github.com/vishavmehra/Omnicult/releases/download/v1.0.0/omnicult-walkthrough.mp4) (50 min 29 s, 1080p, captions burned in; [release page](https://github.com/vishavmehra/Omnicult/releases/tag/v1.0.0) with `captions.srt` and a per-feature `chapters.txt`).
+Both files are also on the [v1.0.0 release page](https://github.com/vishavmehra/Omnicult/releases/tag/v1.0.0).
 
 It is one live session on the deployed app with the reviewer account. It starts at sign-in, creates a new campaign, and uses all 56 features, with every AI step running live on Vertex AI. The voice-over explains each feature, the Google service behind it, and how every number on screen is produced. Waiting time is sped up, and the corner shows the real elapsed time and playback speed.
 
@@ -77,7 +69,7 @@ It is one live session on the deployed app with the reviewer account. It starts 
 
 ## Contents
 
-- [Walkthrough video](#walkthrough-video)
+- [Watch](#watch)
 - [The problem](#the-problem)
 - [How a campaign flows](#how-a-campaign-flows)
 - [Features by workspace](#features-by-workspace)
